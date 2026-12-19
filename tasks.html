@@ -1,66 +1,77 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Завдання | Літопис Слова</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Завдання — Літера</title>
+  <meta name="description" content="Тест із 12 питань, гра на відповідність «автор — твір» і творчі завдання з української літератури.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <header class="header">
-    <a href="index.html" class="logo">Літопис <span>Слова</span></a>
-    <nav class="nav">
+<a class="skip" href="#main">Перейти до змісту</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html"><i></i>Літера</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Меню</button>
+    <nav class="nav" id="nav" aria-label="Основна навігація">
       <a href="index.html">Головна</a>
       <a href="writers.html">Письменники</a>
-      <a href="tasks.html" class="active">Завдання</a>
       <a href="materials.html">Матеріали</a>
+      <a href="tasks.html">Завдання</a>
       <a href="sources.html">Джерела</a>
-      <a href="about.html">Про нас</a>
+      <a href="about.html">Про проєкт</a>
+      <a class="btn btn-primary btn-sm" href="tasks.html">Пройти тест</a>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <main>
-    <section class="container">
-      <div class="section-header">
-        <span class="section-kicker">Практика</span>
-        <h2 class="section-title">Творчі та навчальні завдання</h2>
-        <p class="section-desc">Перевірте, наскільки добре ви орієнтуєтеся в епохах, ідеях та текстах української літератури.</p>
-      </div>
+<main id="main">
+  <div class="wrap page-head">
+    <h1>Завдання</h1>
+    <p>Три формати перевірки: тест із поясненням, гра на пошук пар і творчі завдання з відмітками виконання.</p>
+  </div>
 
-      <div class="themes-grid">
-        <div class="theme-box">
-          <div class="theme-icon">📝</div>
-          <h4>Есе-роздум</h4>
-          <p>Поясніть ідею «сродної праці» Григорія Сковороди на прикладі сучасних професій та життєвих виборів.</p>
-        </div>
-
-        <div class="theme-box">
-          <div class="theme-icon">🔍</div>
-          <h4>Порівняльний аналіз</h4>
-          <p>Порівняйте образ міста у романі Валер'яна Підмогильного «Місто» та сучасній українській прозі.</p>
-        </div>
-
-        <div class="theme-box">
-          <div class="theme-icon">🎭</div>
-          <h4>Символізм у драмі</h4>
-          <p>Визначте ключові конфлікти між світом природи та світом людей у драмі-феєрії Лесі Українки «Лісова пісня».</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="footer-content">
-      <div class="footer-logo">Літопис <span>Слова</span></div>
-      <p>Освітній веб-проєкт, створений за допомогою GitHub Pages.<br>Досліджуйте українську літературу без стереотипів.</p>
-      <div class="footer-meta">© 2026 Всі матеріали у вільному доступі для вивчення</div>
+  <section class="wrap">
+    <div class="box">
+      <h2>Тест</h2>
+      <div class="bar-track" aria-hidden="true"><div class="bar-fill" id="q-bar"></div></div>
+      <div id="quiz"><noscript><p>Для проходження тесту увімкніть JavaScript.</p></noscript></div>
     </div>
-  </footer>
 
-  <script src="script.js"></script>
+    <div class="box">
+      <h2>Знайдіть пару</h2>
+      <p>Оберіть письменника ліворуч, а потім його твір праворуч.</p>
+      <div id="match"></div>
+      <p class="feedback" id="match-msg" aria-live="polite" style="margin-top:16px"></p>
+    </div>
+
+    <div class="box">
+      <h2>Творчі завдання</h2>
+      <p>Позначайте виконані завдання. Прогрес зберігається у вашому браузері.</p>
+      <div class="bar-track" aria-hidden="true"><div class="bar-fill" id="todo-bar"></div></div>
+      <ul class="todo" id="todo"></ul>
+      <p class="years" id="todo-count" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="index.html"><i></i>Літера</a>
+        <p>Навчальний сайт з української літератури для учнів і вчителів.</p>
+      </div>
+      <div><h4>Розділи</h4><ul><li><a href="writers.html">Письменники</a></li><li><a href="materials.html">Матеріали</a></li><li><a href="tasks.html">Завдання</a></li><li><a href="sources.html">Джерела</a></li></ul></div>
+      <div><h4>Письменники</h4><ul><li><a href="writers.html#shevchenko">Тарас Шевченко</a></li><li><a href="writers.html#hohol">Микола Гоголь</a></li><li><a href="writers.html#drach">Іван Драч</a></li><li><a href="writers.html#humeniuk">Борис Гуменюк</a></li></ul></div>
+      <div><h4>Проєкт</h4><ul><li><a href="about.html">Про проєкт</a></li><li><a href="about.html#faq">Часті питання</a></li><li><a href="sources.html#cite">Як цитувати</a></li></ul></div>
+    </div>
+    <div class="copy"><span>© 2026 Літера</span><span>Створено на HTML, CSS і JavaScript</span></div>
+  </div>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
