@@ -1,66 +1,87 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Джерела | Літопис Слова</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Джерела — Літера</title>
+  <meta name="description" content="Використані джерела з бібліографічними описами, приклад оформлення посилань і бібліотеки з текстами творів.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <header class="header">
-    <a href="index.html" class="logo">Літопис <span>Слова</span></a>
-    <nav class="nav">
+<a class="skip" href="#main">Перейти до змісту</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html"><i></i>Літера</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Меню</button>
+    <nav class="nav" id="nav" aria-label="Основна навігація">
       <a href="index.html">Головна</a>
       <a href="writers.html">Письменники</a>
-      <a href="tasks.html">Завдання</a>
       <a href="materials.html">Матеріали</a>
-      <a href="sources.html" class="active">Джерела</a>
-      <a href="about.html">Про нас</a>
+      <a href="tasks.html">Завдання</a>
+      <a href="sources.html">Джерела</a>
+      <a href="about.html">Про проєкт</a>
+      <a class="btn btn-primary btn-sm" href="tasks.html">Пройти тест</a>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <main>
-    <section class="container">
-      <div class="section-header">
-        <span class="section-kicker">Література та архіви</span>
-        <h2 class="section-title">Використані джерела</h2>
-        <p class="section-desc">Рекомендовані онлайн-бібліотеки та дослідження для поглибленого вивчення української літератури.</p>
-      </div>
+<main id="main">
+  <div class="wrap page-head">
+    <h1>Джерела</h1>
+    <p>Матеріали про Івана Драча й Бориса Гуменюка складено за цими джерелами. Дати життя та твори інших письменників варто звірити з енциклопедіями перед уроком.</p>
+  </div>
 
-      <div class="epochs-grid">
-        <div class="epoch-card">
-          <span class="epoch-year">Електронна бібліотека</span>
-          <h3>УкрЛіб</h3>
-          <p>Найбільша відкрита онлайн-бібліотека української літератури з повними текстами творів, біографіями та літературознавчими статтями.</p>
-        </div>
-
-        <div class="epoch-card">
-          <span class="epoch-year">Цифровий архів</span>
-          <h3>Ізборник</h3>
-          <p>Збірка праць з історії України, давніх літописів, творів епохи Бароко та класичних досліджень мовознавства.</p>
-        </div>
-
-        <div class="epoch-card">
-          <span class="epoch-year">Освітній портал</span>
-          <h3>Освіта.ua</h3>
-          <p>Зовнішнє незалежне оцінювання, хрестоматійні матеріали та методичні рекомендації для школярів і студентів.</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="footer-content">
-      <div class="footer-logo">Літопис <span>Слова</span></div>
-      <p>Освітній веб-проєкт, створений за допомогою GitHub Pages.<br>Досліджуйте українську літературу без стереотипів.</p>
-      <div class="footer-meta">© 2026 Всі матеріали у вільному доступі для вивчення</div>
+  <section class="wrap">
+    <h2 id="used">Використані джерела</h2>
+    <div class="cite-list">
+      <div class="cite"><p>Голодович М. І. Гуменюк Борис Борисович. <i>Енциклопедія Сучасної України</i>. Київ : Інститут енциклопедичних досліджень НАН України, 2006. URL: <a href="https://esu.com.ua/pdf/file/24673.pdf">https://esu.com.ua/pdf/file/24673.pdf</a> (дата звернення: 19.12.2026).</p><small>Дата народження, дебют, романи «Лук'янівка» й «Острів».</small><button class="btn btn-ghost btn-sm" data-copy type="button">Копіювати</button></div>
+      <div class="cite"><p>Драч Іван Федорович. <i>Енциклопедія Сучасної України</i>. 2008. URL: <a href="https://www.esu.com.ua/pdf/file/21707.pdf">https://www.esu.com.ua/pdf/file/21707.pdf</a> (дата звернення: 19.12.2026).</p><small>Дати життя, Шевченківська премія 1976 року, звання Героя України.</small><button class="btn btn-ghost btn-sm" data-copy type="button">Копіювати</button></div>
+      <div class="cite"><p>Іван Драч: коротка біографія. <i>Освіта.ua</i>. URL: <a href="https://osvita.ua/school/biography/91240/">https://osvita.ua/school/biography/91240/</a> (дата звернення: 19.12.2026).</p><small>Шкільна біографія, збірка «Соняшник», шістдесятники.</small><button class="btn btn-ghost btn-sm" data-copy type="button">Копіювати</button></div>
+      <div class="cite"><p>Ivan Drach. <i>Wikipedia</i>. URL: <a href="https://en.wikipedia.org/wiki/Ivan_Drach">https://en.wikipedia.org/wiki/Ivan_Drach</a> (дата звернення: 19.12.2026).</p><small>Загальна довідка про життя і громадську діяльність.</small><button class="btn btn-ghost btn-sm" data-copy type="button">Копіювати</button></div>
+      <div class="cite"><p>Головченко Н. Верлібр як форма сучасної української поезії (на прикладі збірки «Вірші з війни» Бориса Гуменюка (2015)). URL: <a href="https://lib.iitta.gov.ua/id/eprint/721012/">https://lib.iitta.gov.ua/id/eprint/721012/</a> (дата звернення: 19.12.2026).</p><small>Аналіз форми верлібру у збірці.</small><button class="btn btn-ghost btn-sm" data-copy type="button">Копіювати</button></div>
+      <div class="cite"><p>Головченко Н. Поезія у прозі як один із жанрових пріоритетів письменника Бориса Гуменюка. URL: <a href="https://lib.iitta.gov.ua/id/eprint/720467/">https://lib.iitta.gov.ua/id/eprint/720467/</a> (дата звернення: 19.12.2026).</p><small>Про вірш прозою «Соняхи».</small><button class="btn btn-ghost btn-sm" data-copy type="button">Копіювати</button></div>
+      <div class="cite"><p>Поезія фронту. <i>Тексти.org.ua</i>. URL: <a href="https://texty.org.ua/articles/56130">https://texty.org.ua/articles/56130</a> (дата звернення: 19.12.2026).</p><small>Рецензія на «Вірші з війни».</small><button class="btn btn-ghost btn-sm" data-copy type="button">Копіювати</button></div>
+      <div class="cite"><p>Борис Гуменюк: книги та біографія. <i>Книгарня «Є»</i>. URL: <a href="https://book-ye.com.ua/authors/boris-gumenyuk/">https://book-ye.com.ua/authors/boris-gumenyuk/</a> (дата звернення: 19.12.2026).</p><small>Військова служба, живопис, проєкт «Українські книги — українським тюрмам».</small><button class="btn btn-ghost btn-sm" data-copy type="button">Копіювати</button></div>
     </div>
-  </footer>
+  </section>
 
-  <script src="script.js"></script>
+  <section class="section">
+    <div class="wrap two">
+      <div id="cite">
+        <h2>Як оформити посилання</h2>
+        <p>Для веб-джерела вкажіть автора (якщо є), назву, назву сайту, адресу та дату звернення.</p>
+        <div class="term"><h3>Шаблон</h3><p>Прізвище І. Назва матеріалу. <i>Назва сайту</i>. URL: адреса (дата звернення: дд.мм.рррр).</p></div>
+        <p style="margin-top:16px">Цитуючи, беріть короткі фрагменти й завжди вказуйте джерело. Твори, на які поширюється авторське право, не копіюйте повністю.</p>
+      </div>
+      <div>
+        <h2>Де шукати тексти творів</h2>
+        <div class="cite-list">
+          <div class="cite"><p><a href="https://esu.com.ua">Енциклопедія Сучасної України</a></p><small>Біографії й статті для перевірки дат.</small></div>
+          <div class="cite"><p><a href="https://ukrlib.com.ua">Українська бібліотека</a></p><small>Тексти творів класиків і шкільні матеріали.</small></div>
+          <div class="cite"><p><a href="https://chtyvo.org.ua">Електронна бібліотека «Чтиво»</a></p><small>Книжки в електронному вигляді, перевіряйте умови використання.</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="index.html"><i></i>Літера</a>
+        <p>Навчальний сайт з української літератури для учнів і вчителів.</p>
+      </div>
+      <div><h4>Розділи</h4><ul><li><a href="writers.html">Письменники</a></li><li><a href="materials.html">Матеріали</a></li><li><a href="tasks.html">Завдання</a></li><li><a href="sources.html">Джерела</a></li></ul></div>
+      <div><h4>Письменники</h4><ul><li><a href="writers.html#shevchenko">Тарас Шевченко</a></li><li><a href="writers.html#hohol">Микола Гоголь</a></li><li><a href="writers.html#drach">Іван Драч</a></li><li><a href="writers.html#humeniuk">Борис Гуменюк</a></li></ul></div>
+      <div><h4>Проєкт</h4><ul><li><a href="about.html">Про проєкт</a></li><li><a href="about.html#faq">Часті питання</a></li><li><a href="sources.html#cite">Як цитувати</a></li></ul></div>
+    </div>
+    <div class="copy"><span>© 2026 Літера</span><span>Створено на HTML, CSS і JavaScript</span></div>
+  </div>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
