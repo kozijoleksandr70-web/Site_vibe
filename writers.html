@@ -1,132 +1,74 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Письменники | Літопис Слова</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Письменники — Літера</title>
+  <meta name="description" content="Картки письменників: Шевченко, Леся Українка, Гоголь, Стус, Костенко, Драч, Гуменюк. Фільтр за епохою й пошук за назвою твору.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <header class="header">
-    <a href="index.html" class="logo">Літопис <span>Слова</span></a>
-    <nav class="nav">
+<a class="skip" href="#main">Перейти до змісту</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html"><i></i>Літера</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Меню</button>
+    <nav class="nav" id="nav" aria-label="Основна навігація">
       <a href="index.html">Головна</a>
-      <a href="writers.html" class="active">Письменники</a>
-      <a href="tasks.html">Завдання</a>
+      <a href="writers.html">Письменники</a>
       <a href="materials.html">Матеріали</a>
+      <a href="tasks.html">Завдання</a>
       <a href="sources.html">Джерела</a>
-      <a href="about.html">Про нас</a>
+      <a href="about.html">Про проєкт</a>
+      <a class="btn btn-primary btn-sm" href="tasks.html">Пройти тест</a>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <main>
-    <section class="container">
-      <div class="section-header">
-        <span class="section-kicker">Обличчя нації</span>
-        <h2 class="section-title">Визначні автори та їхній спадок</h2>
-        <p class="section-desc">Творці, чиї тексти формували мислення поколінь і тримали духовний фронт.</p>
-      </div>
+<main id="main">
+  <div class="wrap page-head">
+    <h1>Письменники</h1>
+    <p>Сім авторів від XIX століття до сьогодні. Оберіть епоху, знайдіть автора за назвою твору й відкрийте картку з фактами.</p>
+  </div>
 
-      <div class="cards-grid">
-        <article class="card">
-          <div class="card-meta">
-            <span class="tag">Бароко & Філософія</span>
-            <span class="date">1722 – 1794</span>
-          </div>
-          <h3>Григорій Сковорода</h3>
-          <p class="card-quote">«Світ ловив мене, та не спіймав.»</p>
-          <p class="card-body">Мандрівний мислитель, родоначальник української філософії серця («кордоцентризму»). Відмовився від церковних та світських кар'єр на користь особистої внутрішньої свободи.</p>
-          <div class="card-bottom">
-            <small>Знакові тексти:</small>
-            <span>«Сад божественних пісень», «Байки харківські»</span>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-meta">
-            <span class="tag">Романтизм & Пророцтво</span>
-            <span class="date">1814 – 1861</span>
-          </div>
-          <h3>Тарас Шевченко</h3>
-          <p class="card-quote">«В своїй хаті своя й правда, і сила, і воля.»</p>
-          <p class="card-body">Творець нової національної свідомості. Вивів мову з рівня просторіччя до високої світової поезії, об'єднавши художній живопис та слово у місію свободи.</p>
-          <div class="card-bottom">
-            <small>Знакові тексти:</small>
-            <span>«Кобзар», «І мертвим, і живим...», «Кавказ»</span>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-meta">
-            <span class="tag">Модерна драма</span>
-            <span class="date">1871 – 1913</span>
-          </div>
-          <h3>Леся Українка</h3>
-          <p class="card-quote">«Щоб не плакать, я сміялась.»</p>
-          <p class="card-body">Інтелектуалка світового рівня, поліглотка, авторка філософських поем та драм, що переосмислили античні, біблійні та фольклорні міфи крізь призму гідності й суверенітету волі.</p>
-          <div class="card-bottom">
-            <small>Знакові тексти:</small>
-            <span>«Лісова пісня», «Кассандра», «Бояриня»</span>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-meta">
-            <span class="tag">Психологічний імпресіонізм</span>
-            <span class="date">1864 – 1913</span>
-          </div>
-          <h3>Михайло Коцюбинський</h3>
-          <p class="card-quote">«Я бачу світ крізь серпанок краси і сонця.»</p>
-          <p class="card-body">«Сонцепоклонник» української новелістики. Майстер світлотіні, настрою та психологічного занурення в людську підсвідомість і таємниці гуцульських гір.</p>
-          <div class="card-bottom">
-            <small>Знакові тексти:</small>
-            <span>«Intermezzo», «Тіні забутих предків»</span>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-meta">
-            <span class="tag">Урбаністичний роман</span>
-            <span class="date">1901 – 1937</span>
-          </div>
-          <h3>Валер'ян Підмогильний</h3>
-          <p class="card-quote">«Місто чекає на сміливих і спраглих життя.»</p>
-          <p class="card-body">Автор першого справжнього модерного роману про завоювання міста людиною села. Психоаналітик, перекладач французької класики, знищений режимом на Соловках.</p>
-          <div class="card-bottom">
-            <small>Знакові тексти:</small>
-            <span>«Місто», «Невеличка драма»</span>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-meta">
-            <span class="tag">Неокласицизм</span>
-            <span class="date">1890 – 1937</span>
-          </div>
-          <h3>Микола Зеров</h3>
-          <p class="card-quote">«Класична пластика і строгість думки.»</p>
-          <p class="card-body">Лідер київських «неокласиків». Естет, перекладач латинських поетів, професор, який вимагав від літератури найвищої фахової майстерності та звернення до європейських джерел.</p>
-          <div class="card-bottom">
-            <small>Знакові тексти:</small>
-            <span>Збірка сонетів «Камена», «Антологія римської поезії»</span>
-          </div>
-        </article>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="footer-content">
-      <div class="footer-logo">Літопис <span>Слова</span></div>
-      <p>Освітній веб-проєкт, створений за допомогою GitHub Pages.<br>Досліджуйте українську літературу без стереотипів.</p>
-      <div class="footer-meta">© 2026 Всі матеріали у вільному доступі для вивчення</div>
+  <section class="wrap">
+    <div class="toolbar">
+      <input type="search" id="w-search" placeholder="Ім'я, твір або жанр" aria-label="Пошук письменника">
+      <button class="chip" data-era="all" aria-pressed="true">Усі</button>
+      <button class="chip" data-era="xix" aria-pressed="false">XIX століття</button>
+      <button class="chip" data-era="xx" aria-pressed="false">XX століття</button>
+      <button class="chip" data-era="now" aria-pressed="false">Сучасність</button>
     </div>
-  </footer>
+    <p class="years" id="w-count" aria-live="polite"></p>
+    <div class="grid" id="writers-grid"><noscript><p>Для перегляду карток увімкніть JavaScript.</p></noscript></div>
+  </section>
 
-  <script src="script.js"></script>
+  <dialog id="w-dialog" aria-labelledby="dlg-name">
+    <div class="dlg-top" id="dlg-top">
+      <div><h2 id="dlg-name" style="margin:0 0 6px"></h2><div id="dlg-meta"></div></div>
+      <button class="dlg-close" id="dlg-close" aria-label="Закрити">×</button>
+    </div>
+    <div class="dlg-body" id="dlg-body"></div>
+  </dialog>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="index.html"><i></i>Літера</a>
+        <p>Навчальний сайт з української літератури для учнів і вчителів.</p>
+      </div>
+      <div><h4>Розділи</h4><ul><li><a href="writers.html">Письменники</a></li><li><a href="materials.html">Матеріали</a></li><li><a href="tasks.html">Завдання</a></li><li><a href="sources.html">Джерела</a></li></ul></div>
+      <div><h4>Письменники</h4><ul><li><a href="writers.html#shevchenko">Тарас Шевченко</a></li><li><a href="writers.html#hohol">Микола Гоголь</a></li><li><a href="writers.html#drach">Іван Драч</a></li><li><a href="writers.html#humeniuk">Борис Гуменюк</a></li></ul></div>
+      <div><h4>Проєкт</h4><ul><li><a href="about.html">Про проєкт</a></li><li><a href="about.html#faq">Часті питання</a></li><li><a href="sources.html#cite">Як цитувати</a></li></ul></div>
+    </div>
+    <div class="copy"><span>© 2026 Літера</span><span>Створено на HTML, CSS і JavaScript</span></div>
+  </div>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
