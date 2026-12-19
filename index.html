@@ -1,77 +1,170 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Головна | Літопис Слова</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Літера — українська література: письменники, конспекти, завдання</title>
+  <meta name="description" content="Навчальний сайт з української літератури: біографії письменників, конспекти, терміни, хронологія й інтерактивні завдання.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <header class="header">
-    <a href="index.html" class="logo">Літопис <span>Слова</span></a>
-    <nav class="nav">
-      <a href="index.html" class="active">Головна</a>
+<a class="skip" href="#main">Перейти до змісту</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html"><i></i>Літера</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Меню</button>
+    <nav class="nav" id="nav" aria-label="Основна навігація">
+      <a href="index.html">Головна</a>
       <a href="writers.html">Письменники</a>
-      <a href="tasks.html">Завдання</a>
       <a href="materials.html">Матеріали</a>
+      <a href="tasks.html">Завдання</a>
       <a href="sources.html">Джерела</a>
-      <a href="about.html">Про нас</a>
+      <a href="about.html">Про проєкт</a>
+      <a class="btn btn-primary btn-sm" href="tasks.html">Пройти тест</a>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <main>
-    <section class="hero">
-      <div class="badge">Культурний простір</div>
-      <h1>Генетичний код українського слова</h1>
-      <p class="subtitle">Від філософських садів Сковороди та бунтарського романтизму до модерних пошуків європейської України. Досліджуйте історію, що витримала століття цензури та репресій.</p>
-      
-      <div class="hero-actions">
-        <a href="writers.html" class="btn btn-primary">Письменники</a>
-        <a href="materials.html" class="btn btn-secondary">Матеріали</a>
-      </div>
-
-      <div class="stats-row">
-        <div class="stat-item">
-          <span class="stat-number">1000+</span>
-          <span class="stat-label">років писемної традиції</span>
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Українська література — яскраво і зрозуміло</h1>
+        <p class="lead">Біографії письменників, конспекти, терміни, хронологія та завдання з перевіркою — усе в одному місці, для уроку й самопідготовки.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="writers.html">Обрати письменника</a>
+          <a class="btn btn-ghost" href="tasks.html">Перевірити знання</a>
         </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item">
-          <span class="stat-number">5</span>
-          <span class="stat-label">ключових літературних діб</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item">
-          <span class="stat-number">∞</span>
-          <span class="stat-label">незламних голосів</span>
+        <div class="popular">Популярне:
+          <a class="pill" href="writers.html#drach">Іван Драч</a>
+          <a class="pill" href="writers.html#hohol">Микола Гоголь</a>
+          <a class="pill" href="writers.html#humeniuk">Борис Гуменюк</a>
         </div>
       </div>
-    </section>
-
-    <section class="container">
-      <div class="quote-card">
-        <span class="quote-symbol">«</span>
-        <p id="quote-text">Любов виникає з любові; коли хочу, щоб мене любили, я сам перший люблю.</p>
-        <span id="quote-author">— Григорій Сковорода</span>
-        <div class="quote-action">
-          <button id="next-quote-btn" class="btn btn-primary">Читати іншу думку</button>
-        </div>
+      <div class="hero-tiles" aria-label="Приклади письменників">
+        <a class="tile c-coral m-sun" href="writers.html#drach" aria-label="Іван Драч"><span class="chip-cap"><b>Іван Драч</b>«Соняшник», 1962</span></a>
+        <a class="tile c-night m-moon" href="writers.html#hohol" aria-label="Микола Гоголь"><span class="chip-cap"><b>Микола Гоголь</b>«Вечори на хуторі…»</span></a>
+        <a class="tile c-mint m-lines" href="writers.html#humeniuk" aria-label="Борис Гуменюк"><span class="chip-cap"><b>Борис Гуменюк</b>«Вірші з війни», 2015</span></a>
+        <a class="tile c-blue m-book" href="writers.html#shevchenko" aria-label="Тарас Шевченко"><span class="chip-cap"><b>Тарас Шевченко</b>«Кобзар», 1840</span></a>
       </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="footer-content">
-      <div class="footer-logo">Літопис <span>Слова</span></div>
-      <p>Освітній веб-проєкт, створений за допомогою GitHub Pages.<br>Досліджуйте українську літературу без стереотипів.</p>
-      <div class="footer-meta">© 2026 Всі матеріали у вільному доступі для вивчення</div>
     </div>
-  </footer>
+  </section>
 
-  <script src="script.js"></script>
+  <section class="section soft">
+    <div class="wrap">
+      <div class="sec-head"><h2>Що тут є</h2></div>
+      <div class="tabs" role="tablist">
+        <button class="tab" role="tab" aria-selected="true" data-panel="p1">Письменники</button>
+        <button class="tab" role="tab" aria-selected="false" data-panel="p2">Матеріали</button>
+        <button class="tab" role="tab" aria-selected="false" data-panel="p3">Завдання</button>
+        <button class="tab" role="tab" aria-selected="false" data-panel="p4">Джерела</button>
+      </div>
+      <div class="panel on" id="p1">
+        <div>
+          <h3>Знайомтеся з авторами</h3>
+          <p>Від Шевченка й Гоголя до сучасних поетів. Фільтруйте за епохою, шукайте за назвою твору і відкривайте картку з фактами.</p>
+          <ul><li>Основні твори та дати</li><li>Особливості творчості</li><li>Швидкий перехід до конспекту</li></ul>
+          <a class="btn btn-primary" href="writers.html">До письменників</a>
+        </div>
+        <div class="tile c-lilac m-leaf" role="img" aria-label="Ілюстрація: листок"></div>
+      </div>
+      <div class="panel" id="p2">
+        <div>
+          <h3>Конспекти, терміни, хронологія</h3>
+          <p>Короткі конспекти по кожному автору з запитаннями для обговорення, словник літературознавчих термінів з пошуком і стрічка подій.</p>
+          <ul><li>20 термінів із поясненнями</li><li>Хронологія від 1809 до 2018 року</li><li>Запитання до кожного письменника</li></ul>
+          <a class="btn btn-primary" href="materials.html">До матеріалів</a>
+        </div>
+        <div class="tile c-sky m-tree" role="img" aria-label="Ілюстрація: дерево"></div>
+      </div>
+      <div class="panel" id="p3">
+        <div>
+          <h3>Тест, пари та творчі завдання</h3>
+          <p>Дванадцять питань з поясненням відповідей, гра «знайди пару» і список творчих завдань, які зберігають ваш прогрес у браузері.</p>
+          <ul><li>Миттєвий розбір помилок</li><li>Гра на відповідність «автор — твір»</li><li>Творчі завдання для уроку</li></ul>
+          <a class="btn btn-primary" href="tasks.html">До завдань</a>
+        </div>
+        <div class="tile c-sun m-wreath" role="img" aria-label="Ілюстрація: вінок"></div>
+      </div>
+      <div class="panel" id="p4">
+        <div>
+          <h3>Звідки взято інформацію</h3>
+          <p>Список джерел із готовими бібліографічними описами та підказками, де шукати тексти творів. Кожен опис можна скопіювати одним кліком.</p>
+          <ul><li>Енциклопедії та статті</li><li>Приклад оформлення посилання</li><li>Бібліотеки з текстами творів</li></ul>
+          <a class="btn btn-primary" href="sources.html">До джерел</a>
+        </div>
+        <div class="tile c-coral m-book" role="img" aria-label="Ілюстрація: книга"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Знайомтеся з письменниками</h2>
+        <a class="btn btn-ghost btn-sm" href="writers.html">Усі письменники</a>
+      </div>
+      <div class="grid" id="featured"><noscript><p>Для перегляду карток увімкніть JavaScript або відкрийте <a href="writers.html">сторінку письменників</a>.</p></noscript></div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Сайт у цифрах">
+    <div class="wrap stats-grid">
+      <div class="stat"><b data-count="writers">7</b><span>письменників</span></div>
+      <div class="stat"><b data-count="terms">20</b><span>термінів</span></div>
+      <div class="stat"><b data-count="timeline">16</b><span>подій у хронології</span></div>
+      <div class="stat"><b data-count="quiz">12</b><span>питань у тесті</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head"><h2>Як працювати із сайтом</h2></div>
+      <ol class="steps">
+        <li><h3>Познайомтеся</h3><p>Оберіть письменника й прочитайте його картку: дати, твори, ключові факти.</p><a href="writers.html">Відкрити письменників</a></li>
+        <li><h3>Закріпіть</h3><p>Перегляньте конспект, виучіть терміни та простежте події на хронології.</p><a href="materials.html">Відкрити матеріали</a></li>
+        <li><h3>Перевірте себе</h3><p>Пройдіть тест, знайдіть пари й позначте виконані творчі завдання.</p><a href="tasks.html">Відкрити завдання</a></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="quote">
+        <blockquote id="quote-text">Борітеся — поборете!</blockquote>
+        <cite id="quote-who">Тарас Шевченко, «Кавказ»</cite>
+        <div><button class="btn btn-ghost" id="quote-next" type="button">Інша цитата</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <h2>Готові перевірити, що ви запам'ятали?</h2>
+        <a class="btn btn-sun" href="tasks.html">Почати тест</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="index.html"><i></i>Літера</a>
+        <p>Навчальний сайт з української літератури для учнів і вчителів.</p>
+      </div>
+      <div><h4>Розділи</h4><ul><li><a href="writers.html">Письменники</a></li><li><a href="materials.html">Матеріали</a></li><li><a href="tasks.html">Завдання</a></li><li><a href="sources.html">Джерела</a></li></ul></div>
+      <div><h4>Письменники</h4><ul><li><a href="writers.html#shevchenko">Тарас Шевченко</a></li><li><a href="writers.html#hohol">Микола Гоголь</a></li><li><a href="writers.html#drach">Іван Драч</a></li><li><a href="writers.html#humeniuk">Борис Гуменюк</a></li></ul></div>
+      <div><h4>Проєкт</h4><ul><li><a href="about.html">Про проєкт</a></li><li><a href="about.html#faq">Часті питання</a></li><li><a href="sources.html#cite">Як цитувати</a></li></ul></div>
+    </div>
+    <div class="copy"><span>© 2026 Літера</span><span>Створено на HTML, CSS і JavaScript</span></div>
+  </div>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
