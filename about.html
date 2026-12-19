@@ -1,60 +1,105 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Про нас | Літопис Слова</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Про проєкт — Літера</title>
+  <meta name="description" content="Для чого створено сайт «Літера», кому він корисний і як ним користуватися.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <header class="header">
-    <a href="index.html" class="logo">Літопис <span>Слова</span></a>
-    <nav class="nav">
+<a class="skip" href="#main">Перейти до змісту</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html"><i></i>Літера</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Меню</button>
+    <nav class="nav" id="nav" aria-label="Основна навігація">
       <a href="index.html">Головна</a>
       <a href="writers.html">Письменники</a>
-      <a href="tasks.html">Завдання</a>
       <a href="materials.html">Матеріали</a>
+      <a href="tasks.html">Завдання</a>
       <a href="sources.html">Джерела</a>
-      <a href="about.html" class="active">Про нас</a>
+      <a href="about.html">Про проєкт</a>
+      <a class="btn btn-primary btn-sm" href="tasks.html">Пройти тест</a>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <main>
-    <section class="container">
-      <div class="section-header">
-        <span class="section-kicker">Ідея проєкту</span>
-        <h2 class="section-title">Про нас</h2>
-        <p class="section-desc">«Літопис Слова» — це освітній веб-проєкт, покликаний показати українську літературу живою, сучасною та вільною від шкільних стереотипів.</p>
-      </div>
+<main id="main">
+  <div class="wrap page-head">
+    <h1>Про проєкт</h1>
+    <p>«Літера» — навчальний сайт, де українська література зібрана так, щоб її було легко вивчати: коротко, наочно й з перевіркою.</p>
+  </div>
 
-      <div class="themes-grid">
-        <div class="theme-box">
-          <div class="theme-icon">🎯</div>
-          <h4>Наша мета</h4>
-          <p>Зручно структурувати ключові епохи, біографії та тексти, щоб кожен охочий міг легко орієнтуватися в українському літературному процесі.</p>
-        </div>
-
-        <div class="theme-box">
-          <div class="theme-icon">💻</div>
-          <h4>Технології</h4>
-          <p>Сайт створено на чистому HTML, CSS та JavaScript і розміщено на платформі GitHub Pages у відкритому доступі.</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="footer-content">
-      <div class="footer-logo">Літопис <span>Слова</span></div>
-      <p>Освітній веб-проєкт, створений за допомогою GitHub Pages.<br>Досліджуйте українську літературу без стереотипів.</p>
-      <div class="footer-meta">© 2026 Всі матеріали у вільному доступі для вивчення</div>
+  <section class="wrap" style="padding-bottom:56px">
+    <h2>Для кого цей сайт</h2>
+    <div class="cards3">
+      <div class="card c-sky"><h3>Для учнів</h3><p>Швидко повторити біографію, терміни й дати та перевірити себе тестом.</p></div>
+      <div class="card c-sun"><h3>Для вчителів</h3><p>Готові конспекти, запитання для обговорення й творчі завдання для уроку.</p></div>
+      <div class="card c-mint"><h3>Для всіх, хто читає</h3><p>Знайомство з класиками та сучасними авторами в одному місці.</p></div>
     </div>
-  </footer>
+  </section>
 
-  <script src="script.js"></script>
+  <section class="section soft">
+    <div class="wrap two">
+      <div>
+        <h2>Що всередині</h2>
+        <ul>
+          <li><a href="writers.html">Письменники</a> — сім карток із фільтром і пошуком.</li>
+          <li><a href="materials.html">Матеріали</a> — конспекти, 20 термінів, хронологія.</li>
+          <li><a href="tasks.html">Завдання</a> — тест, гра на пари, творчі завдання.</li>
+          <li><a href="sources.html">Джерела</a> — готові бібліографічні описи.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Принципи</h2>
+        <ul>
+          <li>Лише перевірені дати й факти, з посиланнями на джерела.</li>
+          <li>Короткі цитати з указанням авторства.</li>
+          <li>Сайт працює на телефоні й керується з клавіатури.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq">
+    <div class="wrap">
+      <h2>Часті питання</h2>
+      <details><summary>Як додати нового письменника?</summary><p>Відкрийте файл script.js і додайте об'єкт у масив WRITERS за зразком наявних: ім'я, роки, твори, факти. Картка, конспект і пошук оновляться самі.</p></details>
+      <details><summary>Де зберігаються результати завдань?</summary><p>Позначки творчих завдань лишаються у вашому браузері. Результат тесту не зберігається й не передається нікуди.</p></details>
+      <details><summary>Чи можна змінити кольори?</summary><p>Так. Кольори задано змінними на початку файлу style.css, змініть їх — і зміниться весь сайт.</p></details>
+      <details><summary>Як цитувати матеріали сайту?</summary><p>Користуйтеся шаблоном зі сторінки <a href="sources.html#cite">«Джерела»</a> і вказуйте дату звернення.</p></details>
+      <details><summary>Знайшли помилку?</summary><p>Напишіть авторові проєкту через репозиторій на GitHub: створіть повідомлення в розділі Issues.</p></details>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <h2>Почніть із першого письменника</h2>
+        <a class="btn btn-sun" href="writers.html">До письменників</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="index.html"><i></i>Літера</a>
+        <p>Навчальний сайт з української літератури для учнів і вчителів.</p>
+      </div>
+      <div><h4>Розділи</h4><ul><li><a href="writers.html">Письменники</a></li><li><a href="materials.html">Матеріали</a></li><li><a href="tasks.html">Завдання</a></li><li><a href="sources.html">Джерела</a></li></ul></div>
+      <div><h4>Письменники</h4><ul><li><a href="writers.html#shevchenko">Тарас Шевченко</a></li><li><a href="writers.html#hohol">Микола Гоголь</a></li><li><a href="writers.html#drach">Іван Драч</a></li><li><a href="writers.html#humeniuk">Борис Гуменюк</a></li></ul></div>
+      <div><h4>Проєкт</h4><ul><li><a href="about.html">Про проєкт</a></li><li><a href="about.html#faq">Часті питання</a></li><li><a href="sources.html#cite">Як цитувати</a></li></ul></div>
+    </div>
+    <div class="copy"><span>© 2026 Літера</span><span>Створено на HTML, CSS і JavaScript</span></div>
+  </div>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
